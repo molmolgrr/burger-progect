@@ -1,0 +1,67 @@
+.container{
+    width: 1440px;
+    height: 1000px;
+    background-color: black;
+    display: flex;
+    justify-content: space-around;
+    
+   
+   
+}
+.box{
+    width: 200px;
+    height: 350px;
+    background-color: #312f30;
+    border-radius: 5px;
+}
+.box img{
+    width: 200px;
+    height: 200px;
+
+    border-radius: 5px;
+}
+.box h1{
+    color: white;
+    display: flex;
+    justify-content: ;
+}
+.box p{
+    color: white;
+}
+.box1{
+    width: 200px;
+    height: 350px;
+    background-color: #312f30;
+    border-radius: 5px;
+}
+.box1 h1{
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+.box1 p{
+    color: white;
+}
+.box1 img{
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+}
+.BOX3{
+    width: 200px;
+    height: 350px;
+    background-color: #312f30;
+    border-radius: 5px;
+}
+.BOX3 img{
+    width: 200px;
+    height: 200px;
+}
+.BOX3 h1{
+    color: white;
+    display: flex;
+    justify-content: center;
+
+}
+
+
